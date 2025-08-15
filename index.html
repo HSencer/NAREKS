@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nareks</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./fonts/fonts.css">
+    <link href="https://fonts.cdnfonts.com/css/geometria" rel="stylesheet">
+
+    <script src="main.js"></script>
+</head>
+
+<body>
+    <nav
+        style="display: flex; background-color: #F6F6F6; justify-content: space-around;align-items: center;height: 80px;">
+        <div>
+            <img src="./img/Nareks.png" alt="logo" style="width: 130px;">
+        </div>
+        <ul style="list-style: none; display: flex; gap: 20px;">
+
+            <li><a href="#" style="color: #323232; font-family: 'Geometria'">Ana səhifə</a></li>
+            <li><a href="Shirket.html" style="color: #323232; font-family: 'Geometria';">Şirkət</a></li>
+            <li><a href="Mehsullar.html" style="color: #323232; font-family:'Geometria';">Məhsullar</a></li>
+            <li><a href="Xidmetler.html" style="color: #323232; font-family:'Geometria';">Xidmətlər</a></li>
+            <li><a href="Bloqlar.html" style="color: #323232; font-family: 'Geometria';">Bloqlar</a></li>
+            <li><a href="Lahiyele.html" style="color: #323232; font-family:'Geometria';">Layihələr</a></li>
+            <li><a href="Sertifikat.html" style="color: #323232; font-family: 'Geometria';">Sertifikatlar</a></li>
+            <li><a href="Əlaqe.html" style="color: #323232; font-family: 'Geometria';">Əlaqə</a></li>
+        </ul>
+        <ul style="list-style: none; display: flex;gap: 15px;">
+            <li><a href="#"
+                    style="background-color: #C5C5C5FF;border-radius: 50%;padding: 9px;color:#FFF ; font-family: 'Geometria';">AZ</a>
+            </li>
+            <li><a href="#"
+                    style="background-color: #DDDDDDFF;border-radius: 50%;padding: 9px;color:#FFF ; font-family: 'Geometria';">EN</a>
+            </li>
+            <li><a href="#"
+                    style="background-color: #DDDDDDFF;border-radius: 50%;padding: 9px;color:#FFF ; font-family: 'Geometria';">RU</a>
+            </li>
+        </ul>
+    </nav>
+    <div class="navbar" style="height: 70px;">
+        <div class="nav-left">
+            <a href="xidmet-detail1.html">Satış sonrası xidmət</a>
+            <a href="xidmet-detail2.html"> Elektrik və mexaniki quraşdırma </a>
+            <a href="xidmet-detail3.html">Layihənin idarə olunması</a>
+        </div>
+
+        <div class="nav-right">
+            <div style="position: relative;">
+                <a href="#" class="offer-button">Qiymət təklifi al</a>
+                <img src="./img/LogoNav.png" alt="LOGO"
+                    style="position: absolute; width: 28px; right: 177px;top: -4px;">
+            </div>
+            <div class="Modal">
+                <div class="Modal-content" style="display: flex;flex-direction: column; gap: 20px; ">
+                    <h2>Qiymet Teklifi</h2>
+                    <input type="text" placeholder="Ad,Soyad" style="padding: 13px; font-weight: 500;">
+                    <input type="text" placeholder="Telefon nomreniz" style="padding: 13px;">
+                    <input type="text" placeholder="Qeydleriniz" style="padding: 13px;">
+                    <button
+                        style="color: white; background-color: red; padding: 13px;font-family: Arial, Helvetica, sans-serif; ">Gonder</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="slider">
+        <div class="slider-inner">
+            <img id="slider-image" src="./img/NarSlider1.jpg" alt="Slider">
+            <div class="slider-overlay">
+                <h2 class="slider-text">Nareks ilə layihələrinizə təcrübə və keyfiyyət qatın!</h2>
+                <a href="Shirket.html" class="slider-btn">Ətraflı</a>
+            </div>
+        </div>
+
+        <button class="prev">&#10094;</button>
+        <button class="next">&#10095;</button>
+    </div>
+
+    <div class="Xidmet">
+        <div style="display: flex; justify-content: space-around; align-items: center; height: 100px;">
+            <p style="padding-right:300px ; color: #404040; font-size: 20px; font-weight: 500;">XİDMƏTLƏR</p>
+            <a href="Xidmetler.html"><p class="underline-hover"
+                style="margin-left:300px ; color: #404040; font-size: 17px; font-family: Arial, Helvetica, sans-serif;">
+                bütün xidmətlər <i class="fa-solid fa-right-long"></i></p></a>
+        </div>
+        <div class="xidmet-cards" style="display: flex;gap: 40px; justify-content: center; height: 450px;">
+            <a href="xidmet-detail1.html">
+                <div
+                    style="box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px; padding:60px 30px ;position: relative;">
+                    <img src="./img/xidmet2.jpg" alt="xidmetler"
+                        style="width: 350px; height: 200px; object-fit: cover;flex-wrap: wrap;">
+                    <p
+                        style="transform: translate(95px,20px);color: #323232;font-weight: 500;font-family: Geometria Bold 700">
+                        Satış sonrası xidmət</p>
+                    <p
+                        style="transform: translate(-28px , -260px );background-color: rgb(195, 11, 11);display: inline-block;color: #FFF;font-family:Arial, Helvetica, sans-serif;padding: 5px;">
+                        +1 il servis</p><button>Ətraflı</button>
+                </div>
+            </a>
+            <a href="xidmet-detail2.html" style="z-index: 1;">
+                <div
+                    style="box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;padding:60px 30px ;position: relative;">
+                    <img src="./img/xidmet3.jpg" alt="xidmetler"
+                        style="width: 350px; height: 200px; object-fit: cover;flex-wrap: wrap;">
+                    <p
+                        style="transform: translate(55px,20px);color: #323232;font-weight: 500;font-family: Geometria Bold 700">
+                        Elektrik və mexaniki quraşdırma</p>
+                    <p
+                        style="transform: translate(-28px , -260px );background-color: rgb(195, 11, 11);display: inline-block;color: #FFF;font-family: Arial, Helvetica, sans-serif ;padding: 5px;">
+                        +1 il servis</p><button>Ətraflı</button>
+                </div>
+            </a>
+            <a href="xidmet-detail3.html">
+                <div
+                    style="box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;padding:60px 30px ;position: relative;">
+                    <img src="./img/xidmet1.jpg" alt="xidmetler"
+                        style="width: 350px; height: 200px; object-fit: cover;flex-wrap: wrap;">
+                    <p
+                        style="transform: translate(85px,20px);color: #323232;font-weight: 500;font-family: Geometria Bold 700">
+                        Layihənin idarə olunması</p>
+                    <p
+                        style="transform: translate(-28px , -260px );background-color: rgb(195, 11, 11);display: inline-block;color: #FFF;font-family: Arial, Helvetica, sans-serif;padding: 5px;">
+                        +1 il servis</p><button> Ətraflı</button>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div style=" background-color: #F6F6F6FF;">
+        <div class="Mehsullar" style="background-color: #F6F6F6FF;">
+            <div style="display: flex; justify-content: space-around; align-items: center; height: 100px;">
+                <p style="padding-right:300px ; color: #404040; font-size: 20px; font-weight: bold;">MƏHSULLAR</p>
+                <p class="underline-hover"
+                    style="margin-left:300px ; color: #404040; font-size: 17px; font-family: Arial, Helvetica, sans-serif;">
+                    bütün məhsullar <i class="fa-solid fa-right-long"></i></p>
+            </div>
+            <!-- MAHSULLAR -->
+            <!-- MAHSULLAR -->
+            <!-- MAHSULLAR -->
+            <!-- MAHSULLAR -->
+            <div style="height: 550px;margin-top:  60px;">
+
+                <div class="cards-container">
+                    <a href="#">
+                        <div class="card">
+                            <img src="./img/Mehsullar1.jpg" alt="Card Image">
+                            <div class="overlay">
+                                <p>
+                                    <span class="main-text">HVAC məhsulları</span>
+                                    <span class="extra-text">ətraflı</span>
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="card">
+                            <img src="./img/Mehsullar2.jpg" alt="Card Image">
+                            <div class="overlay">
+                                <p>
+                                    <span class="main-text">PLC avtomatlaşdırma sistemləri
+                                    </span>
+                                    <span class="extra-text">ətraflı</span>
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="card">
+                            <img src="./img/Mehsullar3.jpg" alt="Card Image">
+                            <div class="overlay">
+                                <p>
+                                    <span class="main-text">
+                                        Yanğın mühafizə sistemləri
+                                    </span>
+                                    <span class="extra-text">ətraflı</span>
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="card">
+                            <img src="./img/Mehsullar4.jpg" alt="Card Image">
+                            <div class="overlay">
+                                <p>
+                                    <span class="main-text">Panel istehsalı</span>
+                                    <span class="extra-text">ətraflı</span>
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="card">
+                            <img src="./img/Mehsullar5.jpg" alt="Card Image">
+                            <div class="overlay">
+                                <p>
+                                    <span class="main-text">
+                                        Ağıllı ev sistemləri
+                                    </span>
+                                    <span class="extra-text">ətraflı</span>
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="card">
+                            <img src="./img/Mehsullar6.jpg" alt="Card Image">
+                            <div class="overlay">
+                                <p>
+                                    <span class="main-text">Bina idarəetmə sistemləri
+                                    </span>
+                                    <span class="extra-text">ətraflı</span>
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="card">
+                            <img src="./img/Mehsullar7.jpg" alt="Card Image">
+                            <div class="overlay">
+                                <p>
+                                    <span class="main-text">Qazla yanğın söndürmə sistemləri
+                                    </span>
+                                    <span class="extra-text">ətraflı</span>
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="card">
+                            <img src="./img/Mehsullar8.jpg" alt="Card Image">
+                            <div class="overlay">
+                                <p>
+                                    <span class="main-text">Fövqəladə hallar elan sistemləri
+                                    </span>
+                                    <span class="extra-text">ətraflı</span>
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    </div>
+
+
+    <div class="LAHİYƏLƏR" style="margin-top: 50px;">
+        <div style="display: flex; justify-content: center; align-items: center; height: 50px;margin-bottom: 30px;">
+            <p
+                style="font-weight: 500; font-family: 'Geometria Bold 700', sans-serif; font-size: 21px; color: #323232;">
+                LAHİYƏLƏR
+            </p>
+        </div>
+        <div style="background-color: #323232; padding: 1px 0 40px 0;margin: 0 130px;border-radius: 25px;">
+            <a href="Lahiyele.html">
+                <div class="slayt-qutu">
+                    <div class="slayt-icerik" id="slayt-icerik"></div>
+                </div>
+            </a>
+
+
+            <div class="indicator-wrapper"></div>
+
+
+            <div style="display: flex; justify-content: center; align-items: center; height: 70px;">
+                <a class="underline-hover2" href="Lahiyele.html" style="background-color: rgb(195, 11, 11); color: #FFF; padding: 20px 50px; border-radius: 20px; box-shadow:
+                rgba(0, 0, 0, 0.25) 0px 54px 55px,
+                rgba(0, 0, 0, 0.12) 0px -12px 30px,
+                rgba(0, 0, 0, 0.12) 0px 4px 6px,
+                rgba(0, 0, 0, 0.17) 0px 12px 13px,
+                rgba(0, 0, 0, 0.09) 0px -3px 5px; margin-top: 30px;">
+
+                    Bütün layihələrə bax
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div class="BLOQLAR" style="background-color: #F6F6F6;margin: 70px 0;">
+        <div style="display: flex; justify-content: space-around; align-items: center; height: 200px;">
+            <p style="padding-right:320px ; color: #404040; font-size: 20px; font-weight: bold;">Bloqlar</p>
+            <a href="Bloqlar.html"><p class="underline-hover"
+                style="margin-left:320px ; color: #404040; font-size: 17px; font-family: Arial, Helvetica, sans-serif;">
+                bütün bloqlar<i class="fa-solid fa-right-long"></i></p></a>
+        </div>
+        <div class="bloq-cards" style="display: flex;gap: 40px; justify-content: center; height: 450px;">
+
+            <div><a href="bloqlar-detail1.html"><img src="./img/Bloqlar1.jpg" alt="xidmetler"
+                        style="width: 380px; height: 260px; object-fit: cover;border-radius: 20px;"></a>
+                <p
+                    style="transform: translate(5px,15px);color: #323232;font-weight: 500;font-family:Geometria Extra-bold 800">
+                    Satış sonrası xidmət nə üçün vacibdir?</p>
+                <p
+                    style="transform: translate(5px, 23px);color: #323232;font-weight: 500; font-family: Geometria Extra-bold 800">
+                    <i class="fa-solid fa-eye"></i>409 / 1-02-2024, 16:38
+                </p>
+            </div>
+
+
+            <div>
+                <a href="bloqlar-detail2.html"><img src="./img/Bloqlar2.jpg" alt="xidmetler"
+                        style="width: 380px; height: 260px; object-fit: cover;border-radius: 20px;transform: scale(10px);"></a>
+                <p
+                    style="transform: translate(5px,15px);color: #323232;font-weight: 500;font-family: Geometria Extra-bold 800">
+                    Sistem dizaynı nədir?</p>
+                <p
+                    style="transform: translate(5px, 23px);color: #323232;font-weight: 500; font-family: Geometria Extra-bold 800">
+                    <i class="fa-solid fa-eye"></i> 373 / 1-02-2024, 16:11
+                </p>
+            </div>
+
+
+            <div>
+                <a href="bloqlar-detail3.html"><img src="./img/Bloqlar3.jpg" alt="xidmetler"
+                        style="width: 380px; height: 260px; object-fit: cover;border-radius: 20px;"></a>
+                <p
+                    style="transform: translate(5px,15px);color: #323232;font-weight: 500; font-family: Geometria Extra-bold 800">
+                    Satış sonrası xidmət nə üçün vacibdir?</p>
+                <p
+                    style="transform: translate(5px, 23px);color: #323232;font-weight: 500; font-family: Geometria Extra-bold 800">
+                    <i class="fa-solid fa-eye"></i> 428 / 30-01-2024, 15:03
+                </p>
+            </div>
+
+        </div>
+    </div>
+    <div class="REFERANSLAR" style="height: 350px;">
+        <div style="display: flex; justify-content: space-around; align-items: center; height: 60px;">
+            <p style="padding-right:300px ; color: #404040; font-size: 20px; font-weight: 500;">Referanslar</p>
+            <a href="Referanslar.html"><p class="underline-hover"
+                style="margin-left:300px ; color: #404040; font-size: 17px; font-family: Arial, Helvetica, sans-serif;">
+                bütün referanslar
+                <i class="fa-solid fa-right-long"></i>
+            </p></a>
+        </div>
+
+        <div class="slider-contain">
+            <div class="slider3" id="slider">
+
+                <div class="img-card"><img src="./img/Thumbs1.png" alt="img"></div>
+                <div class="img-card"><img src="./img/Thumbs2.png" alt="img"></div>
+                <div class="img-card"><img src="./img/Thumbs3.png" alt="img"></div>
+                <div class="img-card"><img src="./img/Thumbs4.png" alt="img"></div>
+                <div class="img-card"><img src="./img/Thumbs5.png" alt="img"></div>
+                <div class="img-card"><img src="./img/Thumbs6.png" alt="img"></div>
+                <div class="img-card"><img src="./img/Thumbs7.png" alt="img"></div>
+                <div class="img-card"><img src="./img/Thumbs8.png" alt="img"></div>
+                <div class="img-card"><img src="./img/Thumbs9.png" alt="img"></div>
+            </div>
+        </div>
+
+        <div class="Footer">
+            <div class="Footer1">
+                <p>Xidmətlərimizlə bağlı sualınız varsa, icazə verin sizə zəng edək!</p>
+                <button href="#">Zəng sifarişi et</button>
+            </div>
+            <div class="Footer2">
+                <div class="Footer2-1">
+                    <img src="./img/nareks-logo-white.png" alt="LOGO">
+                    <ul>
+                        <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-twitter"></i></a></i></li>
+                    </ul>
+                </div>
+                <div class="Footer2-2">
+                    <ul>
+                        <li>Ana səhifə</li>
+                        <li>Şirkət</li>
+                        <li>Məhsullar</li>
+                        <li>Xidmətlər</li>
+                        <li>Bloqlar</li>
+                        <li>Layihələr</li>
+                        <li>Sertifikatlar</li>
+                        <li>Referanslar</li>
+                        <li>Əlaqə</li>
+                        <li><i class="fa-solid fa-phone"></i>+994 (12) 511 53 41</li>
+                        <li><i class="fa-solid fa-phone"></i>+90 (312) 418 28 81</li>
+                        <li><i class="fa-solid fa-envelope"></i>Email info@nareks.com</li>
+                    </ul>
+                </div>
+                <div class="Footer2-3">
+                    <ul>
+                        <li>Copyright © 2025 Nareks.</li>
+                        <li class="LI"><img src="./img/Ok.png" alt="Logo"></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    </div>
+
+</body>
+
+<script>
+    modal(".offer-button", ".Modal", ".Modal-content", true)
+</script>
+<script src="slider.js"></script>
+<script src="slider2.js"></script>
+<script src="slider3.js"></script>
+
+</html>
